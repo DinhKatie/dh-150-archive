@@ -5,12 +5,7 @@ date_created: "2013"
 rights: Linked from Youtube
 source_url: https://papersplea.se/
 image: /assets/images/papersplease.png
-embed_url: >-
-  <iframe width="560" height="315"
-  src="https://www.youtube.com/embed/_QP5X6fcukM?si=qTCW2LjTgGk9XXE3"
-  title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-  clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+embed_url: https://www.youtube.com/embed/_QP5X6fcukM?si=GbQXhgVT3wKqnLfq
 ---
 Released on August 8, 2013, *Papers, Please* was made almost entirely by one person, Lucas Pope.
 
