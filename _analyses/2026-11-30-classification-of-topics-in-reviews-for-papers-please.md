@@ -36,3 +36,5 @@ guardrails: >-
 verdict: Ready with guardrails
 ---
 Against my tags, agreement was moderate (Cohen's kappa 0.59 and 0.45). Claude kept 81 to 85% of my tags but added extras, so its main flaw was over-tagging, especially in "Social commentary," its weakest category (F1 0.33 to 0.40). The two different runs agreed with each other (kappa 0.76) more than with me. The two runs agreed with each other (kappa 0.76) more than with me: tags both runs gave matched mine 65% of the time, versus 9% for tags only one run gave. All 40 evidence quotes were verbatim, though a real quote did not always justify its tag. Claude finished in about 3 minutes, while reading and manually tagging took me about 20 (not counting the time to find sources).
+
+A spreadsheet of the excerpts, sites, and my tags can be found here: [https://docs.google.com/spreadsheets/d/1R8gFA16lvjupQ7KdToprKJYc8n8ALwN-FmZYdQiISt4/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1R8gFA16lvjupQ7KdToprKJYc8n8ALwN-FmZYdQiISt4/edit?usp=sharing)
