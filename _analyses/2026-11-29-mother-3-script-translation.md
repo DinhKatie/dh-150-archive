@@ -28,6 +28,4 @@ norm: 'Our benchmark is the Semantic Textual Similarity Benchmark (STS-B),
 guardrails: No guardrails were required in acquiring usable input.
 verdict: Ready for archives
 ---
-
-
 NOTE: Creator Shigesato Itoi intentionally writes the game's text entirely in the phonetic kana syllabary.
