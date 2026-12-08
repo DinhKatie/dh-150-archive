@@ -1,8 +1,16 @@
 ---
-title: Audio Transcription of Firewatch's Radio Chatter
-task_type: Transcription (audio)
-artifact: Firewatch (2016)
-tool: Gemini Hydrogen 4
+title: "Audio Transcription of Firewatch's Radio Chatter"
+task_type: "Transcription (audio)"
+artifact: "Firewatch (2016)"
+tool: "Gemini Hydrogen 4"
+manual_approach: "Human transcription of the Day 33 radio dialogue between Henry and Delilah."
+manual_result: "405 words in the cleaned manual reference transcription."
+prompt_settings: "Gemini was instructed to transcribe the supplied audio, identify Henry and Delilah, and follow a consistent dialogue format."
+ai_result: "402 words, with 2 substitutions, 3 deletions, and 0 insertions relative to the manual reference."
+metric: "Word Error Rate (WER): 1.23%. Word accuracy relative to manual reference: 98.77%."
+norm: "The cleaned human transcription serves as the reference standard. Word Error Rate is an established speech recognition evaluation metric. Capitalization, punctuation, and speaker labels were excluded."
+guardrails: "Use only the supplied audio, avoid external scripts, identify the speakers, and maintain a consistent transcription format."
+verdict: "Yes, with human verification"
 ---
 
 ## Quantitative and Qualitative Analysis
