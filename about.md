@@ -1,4 +1,7 @@
 ---
+title: About
+permalink: /about/
+layout: page
 ---
 Our team is known as "One and Zero," a reference to computer binary being composed entirely of ones and zeroes. This is to reflect the foundations that led to the creation and cultural significance of video games.
 

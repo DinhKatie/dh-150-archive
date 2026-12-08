@@ -1,4 +1,8 @@
 ---
+title: Argument
+permalink: /paper/
+layout: page
+subtitle: Title of your paper goes here
 ---
 **How Video Games Shape Culture and Society: An Argument for Preservation**
 
