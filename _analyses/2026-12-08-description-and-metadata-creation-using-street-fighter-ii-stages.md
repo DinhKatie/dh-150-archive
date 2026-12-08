@@ -3,6 +3,11 @@ title: Description and Metadata Creation using Street Fighter II Stages
 task_type: Description / metadata creation
 artifact: Street Fighter II
 tool: Google Gemini
+prompt_settings: >-
+  Gemini was provided with the same three screenshots and metadata framework. It
+  was instructed to distinguish visible information from inferred information,
+  acknowledge uncertainty, avoid external sources, and provide exactly ten
+  unique descriptive tags per screenshot.
 manual_approach: >-
   A human evaluator independently recorded descriptive metadata for three
   gameplay screenshots, including characters, environments, gameplay actions,
@@ -11,27 +16,21 @@ manual_result: >-
   Thirty descriptive tags were recorded across three screenshots. Human
   descriptions included both visible features and subjective associations,
   including nostalgia and vintage aesthetics.
-prompt_settings: >-
-  Gemini was provided with the same three screenshots and metadata framework.
-  It was instructed to distinguish visible information from inferred
-  information, acknowledge uncertainty, avoid external sources, and provide
-  exactly ten unique descriptive tags per screenshot.
 ai_result: >-
-  Gemini generated thirty descriptive tags and detailed metadata for the
-  three screenshots, emphasizing characters, environments, objects, and
-  gameplay mechanics.
+  Gemini generated thirty descriptive tags and detailed metadata for the three
+  screenshots, emphasizing characters, environments, objects, and gameplay
+  mechanics.
 metric: "Jaccard Similarity: 27.78% average across three screenshots."
 norm: >-
   Human-generated metadata serves as the comparison reference. Jaccard
-  Similarity measures exact tag agreement, with 100% representing identical
-  sets and 0% representing no shared tags. Capitalization was ignored.
+  Similarity measures exact tag agreement, with 100% representing identical sets
+  and 0% representing no shared tags. Capitalization was ignored.
 guardrails: >-
-  Use only the supplied screenshots, distinguish observations from
-  inferences, acknowledge unknown information, avoid unsupported conclusions,
-  and do not infer a winner solely from remaining health.
-verdict: Suitable with human review
+  Use only the supplied screenshots, distinguish observations from inferences,
+  acknowledge unknown information, avoid unsupported conclusions, and do not
+  infer a winner solely from remaining health.
+verdict: Ready with guardrails
 ---
-
 ## Research Objective
 
 This analysis evaluates whether artificial intelligence can generate useful
