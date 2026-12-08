@@ -1,10 +1,17 @@
 ---
 title: "Papers, Please "
+order: 1
 creator: Lucas Pope
 date_created: "2013"
+medium: Video game; online reviews and essays.
 rights: Linked from Youtube
 source_url: https://papersplea.se/
 image: /assets/images/papersplease.png
+image_alt: >-
+  The image showcases two devices, a phone and a tablet, showcasing the main
+  interface of the game Papers Please. In each display one can see the person
+  being serviced at the top half, while the player evaluates their paperwork in
+  the bottom half.
 embed_url: https://www.youtube.com/embed/_QP5X6fcukM?si=GbQXhgVT3wKqnLfq
 ---
 Released on August 8, 2013, *Papers, Please* was made almost entirely by one person, Lucas Pope.
