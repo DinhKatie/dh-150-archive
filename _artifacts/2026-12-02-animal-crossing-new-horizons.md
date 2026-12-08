@@ -1,6 +1,6 @@
 ---
 title: "Animal Crossing: New Horizons"
-order: -1
+order: 5
 creator: Nintendo
 date_created: "2020"
 medium: Video game
