@@ -1,13 +1,12 @@
-
 ---
-title: Firewatch
+title: "Firewatch"
 order: 3
-creator: Campo Santo
+creator: "Campo Santo"
 date_created: "2016"
-medium: In-game dialogue audio.
-rights: Selected dialogue excerpts used for educational analysis and commentary.
-image: /assets/images/capsule_616x353.jpg
-embed_url: https://www.youtube.com/embed/uR1SZdCbidw?si=kC-1evTQkQJCJMOF
+medium: "In-game dialogue audio."
+rights: "Selected dialogue excerpts used for educational analysis and commentary."
+image: "/assets/images/capsule_616x353.jpg"
+embed_url: "https://www.youtube.com/embed/uR1SZdCbidw?si=kC-1evTQkQJCJMOF"
 ---
 
 Firewatch (2016) was created by Campo Santo and is an example of video games being used as both an art form and a means of expressing emotion. It is set in the Wyoming wilderness in 1989 and follows Henry as he accepts a position as a fire lookout to escape difficulties in his personal life. Henry mainly interacts with his superior, Delilah, via a walkie-talkie.
