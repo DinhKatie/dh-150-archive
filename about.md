@@ -1,7 +1,4 @@
 ---
-title: About
-permalink: /about/
-layout: page
 ---
 Our team is known as "One and Zero," a reference to computer binary being composed entirely of ones and zeroes. This is to reflect the foundations that led to the creation and cultural significance of video games.
 
@@ -11,11 +8,11 @@ The archive was created due to our shared appreciation towards the experiences t
 
 First and foremost though, we wanted to share our perspective as gamers.
 
-++Tools Used++
+**Tools Used:**
 
 Gemini Hydrogen 4, Claude Sonnet 5.5, DGT HUM 150 Google Colab Notebooks
 
-++Acknowledgements/Credits++
+**Acknowledgements/Credits:**
 
 **Mother 3 (2006)**
 
@@ -49,7 +46,7 @@ Gemini Hydrogen 4, Claude Sonnet 5.5, DGT HUM 150 Google Colab Notebooks
 - Lucas Pope as Game creator and developer.
 - Papers, Please community as Online discussions and interpretations.
 
-## **Additional referenced games**
+**Additional referenced games**
 
 - Toby Fox as Creator of *Undertale* (2015).
 - Nintendo and the Super Smash Bros. development teams as Referenced crossover fighting game series.
