@@ -1,7 +1,4 @@
 ---
-title: About
-permalink: /about/
-layout: page
 ---
 Introduce your team and explain how the archive was made.
 
@@ -11,6 +8,6 @@ Our team is known as "One and Zero," a reference to computer binary being compos
 
 Our team is composed of three people: Katie Dinh, Sunny Anand, and Diego Paz. This archive was created for the DGT HUM 150 course, specifically hosted in Fall 2026 at UCLA; the course develops skills in advanced research through the use of practical methods adjacent to AI to solve thematic issues in digital humanities.
 
-Tools used:
+Tools used: Gemini Hydrogen 4, Claude Sonnet 5.5
 
-Acknowledgements:
+Acknowledgements/Credits:
