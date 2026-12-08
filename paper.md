@@ -2,7 +2,7 @@
 title: Argument
 permalink: /paper/
 layout: page
-subtitle: How Video Games Shape Culture and Society: An Argument for Preservation
+subtitle: How Video Games Shape Culture and Society; An Argument for Preservation
 ---
 **As media becomes increasingly digitized in the modern age, the preservation of video games is in jeopardy as major competing storefronts convert to digital-only license rentals. Unlike traditional physical media, digital games can become inaccessible when storefronts close, publishers discontinue support, or online servers are shut down. The shutdown of Ubisoft’s The Crew illustrates how access can disappear even after purchase. Games are a major cultural medium, and their disappearance would leave gaps in the historical record. Video games have grown beyond their original purpose as idle entertainment as they have also come to express ideas, cultures, and shared experiences. Like literature and film, games can reflect the political and social state of the period they were created in. However, their interactivity means that simply watching or reading about the game does not fully convey its meaning as the individually-made decisions and mechanics are what drives the experience. The preservation of video games requires gaming publishers to ensure their games remain playable upon purchase and potentially creating legislation towards providing consumers with stronger ownership of their games. This would need wider support and resources not currently available here, and so this archive instead illustrates a collection of video games with deep cultural or historical significance through their real-world commentary, storytelling, and societal impact to show they deserve preservation.**
 
