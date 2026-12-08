@@ -27,14 +27,14 @@ Gemini Hydrogen 4, Claude Sonnet 5.5, DGT HUM 150 Google Colab Notebooks
 - Campo Santo as Game developer.
 - Steady Eddie as YouTube gameplay and dialogue recording.
 - Nintendo Everything as Image source.
-- [Firewatch dialogue recording](https://www.youtube.com/watch?v=uR1SZdCbidw&utm_source=chatgpt.com)
+- [Firewatch dialogue recording](https://youtu.be/ZRL3EmtMx-c?si=4pqVaIDu3xh_qPgW)
 
 **Street Fighter II (1991)**
 
 - Capcom as Game developer and publisher.
 - MobyGames as Gameplay screenshot repository.
 - BBC — Preliminary image source (assuming "BCC" in your document is a typo).
-- [MobyGames screenshot collection](https://www.mobygames.com/game/6239/street-fighter-ii/screenshots/?utm_source=chatgpt.com)
+- [MobyGames screenshot collection](https://www.mobygames.com/game/6239/street-fighter-ii/screenshots)
 
 **Animal Crossing: New Horizons (2020)**
 
