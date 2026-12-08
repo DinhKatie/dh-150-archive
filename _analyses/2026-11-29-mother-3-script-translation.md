@@ -3,7 +3,6 @@ title: Mother 3 Script Translation & Semantic Similarity
 task_type: Translation
 artifact: Script sample entry for Mother 3 (2006)
 tool: Gemini Hydrogen 4
-image: /assets/images/papersplease.png
 prompt_settings: Please translate the following Japanese passage in katakana to
   English under the context that you are a localizer for a major video game
   company.

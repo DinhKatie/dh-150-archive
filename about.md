@@ -1,4 +1,7 @@
 ---
+title: About
+permalink: /about/
+layout: page
 ---
 Introduce your team and explain how the archive was made.
 
