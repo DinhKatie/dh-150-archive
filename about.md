@@ -1,8 +1,8 @@
 ---
 ---
-~~Introduce your team and explain how the archive was made.~~
+Introduce your team and explain how the archive was made.
 
-~~Suggested contents: who worked on this, what the course is, which tools you used, and any acknowledgments or credits for sources.~~
+Suggested contents: who worked on this, what the course is, which tools you used, and any acknowledgments or credits for sources.
 
 Our team is known as "One and Zero," a reference to computer binary being composed entirely of ones and zeroes. This is to reflect the foundations that led to the creation and cultural significance of video games.
 
