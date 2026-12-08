@@ -3,8 +3,10 @@ title: Street Fighter II
 order: 4
 creator: Capcom
 date_created: "1991"
-medium: In-game screenshots
-rights: Selected gameplay screenshots used for educational analysis and commentary. Original game content belongs to its respective rights holders.
+medium: Video game; in-game screenshots for AI analysis.
+rights: >-
+  Selected gameplay screenshots used for educational analysis and commentary.
+  Original game content belongs to its respective rights holders.
 source_url: https://www.mobygames.com/game/6239/street-fighter-ii/screenshots/
 image: /assets/images/s-l1200.jpg
 image_alt: >-
@@ -13,7 +15,6 @@ image_alt: >-
   ground.
 embed_url: https://www.youtube.com/embed/xI284D4y1q4?si=DfJQSEFo4ucDNrI7
 ---
-
 ## Historical and Cultural Significance
 
 Capcom's 1991 game, Street Fighter II, played a significant role in the development of competitive video games and arcade culture. Many video games are narrative-driven, but Street Fighter II is more centered around rivalry, improving one's gaming abilities, and sharing those abilities with others. The game helped establish fighting games as a prominent genre and encouraged the formation of gaming communities.
