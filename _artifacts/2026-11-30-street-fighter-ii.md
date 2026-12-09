@@ -15,6 +15,8 @@ image_alt: >-
   ground.
 embed_url: https://www.youtube.com/embed/xI284D4y1q4?si=DfJQSEFo4ucDNrI7
 ---
-Capcom's 1991 game, Street Fighter II, played a significant role in the development of competitive video games and arcade culture. Many video games are narrative-driven, but Street Fighter II is more centered around rivalry, improving one's gaming abilities, and sharing those abilities with others. The game helped establish fighting games as a prominent genre and encouraged the formation of gaming communities.
+Capcom's 1991 game, Street Fighter II, played a significant role in the development of competitive video games and arcade culture. While many video games are narrative-driven, Street Fighter II is more centered around rivalry, improving one's gaming abilities, and sharing those abilities with others. The game helped establish fighting games as a prominent genre and encouraged the formation of gaming communities that continue to thrive today.
 
 Street Fighter II can also be used to show that video games can transcend cultures and locations. Its diverse cast hails from a range of nations, and its stages are inspired by real-world locations. Alongside familiar cultural references, this encourages people to reflect on culture and the generalization of nationalities to suit an international market.
+
+For these reasons, Street Fighter II is preserved here as a record of how games shaped social spaces, competition, and global perceptions. It stands among the titles our museum considers essential to understanding the medium's cultural history. Keeping it playable allows future generations to experience it as its original audience did: side by side, face to face, and one round at a time.
