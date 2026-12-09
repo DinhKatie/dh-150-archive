@@ -7,7 +7,7 @@ team: "Ones and Zeroes"                  # CHANGE ME: your team name
 description: "Video games have become more than temporary entertainment as they actively impact pop culture, social communities, and reflect society at the time, and thus should be preserved.
 "
 course: "DH 150, UCLA"
-accent_color: "#0b5d7a"                # optional: any hex color for links and buttons
+accent_color: "#a758e0"                # optional: any hex color for links and buttons
 
 # IMPORTANT. CHANGE ME: put a slash, then your repository name exactly.
 # Example: if your repository is called dh150-red-team, write "/dh150-red-team"
